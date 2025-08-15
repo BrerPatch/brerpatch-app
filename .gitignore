@@ -1,0 +1,80 @@
+# -------------------------------------------------
+# Core: Dependencies & package managers
+# -------------------------------------------------
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# -------------------------------------------------
+# Testing & coverage
+# -------------------------------------------------
+coverage/
+
+# -------------------------------------------------
+# Next.js build output
+# -------------------------------------------------
+.next/
+out/
+
+# -------------------------------------------------
+# Production builds
+# -------------------------------------------------
+build/
+
+# -------------------------------------------------
+# Misc OS / system files
+# -------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -------------------------------------------------
+# Security: Private keys / certs
+# -------------------------------------------------
+*.pem
+
+# -------------------------------------------------
+# Debug / log files
+# -------------------------------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------------------------------
+# Environment variables & secrets
+# (Ignore all .env files by default; opt-in per project if needed)
+# -------------------------------------------------
+.env*
+!.env.example  # Allow a template env file
+
+# -------------------------------------------------
+# Deployment / platform-specific
+# -------------------------------------------------
+.vercel
+
+# -------------------------------------------------
+# TypeScript
+# -------------------------------------------------
+*.tsbuildinfo
+next-env.d.ts
+
+# -------------------------------------------------
+# VS Code settings (ignore personal configs, keep shared ones)
+# -------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# -------------------------------------------------
+# Lock files (optional: comment out if you want them tracked)
+# -------------------------------------------------
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
